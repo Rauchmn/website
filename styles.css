@@ -1,0 +1,13 @@
+            body {
+                color:white;                
+                min-height:100vh;
+                font-family:arial;
+                font-weight:bold;               
+                background:linear-gradient(red,orange);
+            }
+            strong {
+                color:yellow;
+            }
+            a {
+                color:white;
+            }
